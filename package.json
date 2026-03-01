@@ -1,0 +1,19 @@
+{
+  "name": "alpacha",
+  "version": "1.1.0",
+  "description": "Alpacha - Social media content scraping and posting reminders app",
+  "main": "platforms/android/assets/www/js/index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "cordova",
+    "phonegap",
+    "social-media"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "jsdom": "^22.0.0"
+  }
+}
